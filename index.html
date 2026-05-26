@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kalaipuyal Academy</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Kalaipuyal Academy</h1>
+        <p>Classic training in Silambam, Dance & Heritage Arts</p>
+      </div>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="silambam.html">Silambam</a>
+        <a href="classical-dance.html">Classical Dance</a>
+        <a href="western-dance.html">Western Dance</a>
+        <a href="folk-dance.html">Folk Dance</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div>
+        <span class="eyebrow">Kalaipuyal Academy</span>
+        <h2>Where Tradition and Art Unite</h2>
+        <p>Join our tailored classes in Silambam, Classical Dance, Western Dance, and Folk Dance. Discover a graceful learning experience rooted in culture and timeless craft.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#lead-form">Enroll Now</a>
+          <a class="button button-secondary" href="silambam.html">View Silambam</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1516091870050-f8d6d8f3bb14?auto=format&fit=crop&w=800&q=80" alt="Traditional dance" />
+      </div>
+    </section>
+
+    <section class="services container">
+      <h3>Our Signature Programs</h3>
+      <div class="service-grid">
+        <article class="service-card">
+          <h4>Silambam</h4>
+          <p>Traditional stick-art and martial movement, building strength, balance, and discipline.</p>
+          <p><strong>Sat & Sun | 5-6pm</strong></p>
+          <a class="button button-outline" href="silambam.html">Learn More</a>
+        </article>
+        <article class="service-card">
+          <h4>Classical Dance</h4>
+          <p>Graceful Bharatanatyam-inspired training for rhythm, expression, and poise.</p>
+          <p><strong>Mon - Wed | 5:30-6:30pm</strong></p>
+          <a class="button button-outline" href="classical-dance.html">Learn More</a>
+        </article>
+        <article class="service-card">
+          <h4>Western Dance</h4>
+          <p>Modern choreography and energetic classes for confidence and stage presence.</p>
+          <p><strong>Fri - Sun | 5:30-6:30pm</strong></p>
+          <a class="button button-outline" href="western-dance.html">Learn More</a>
+        </article>
+        <article class="service-card">
+          <h4>Folk Dance</h4>
+          <p>Celebrate regional stories through lively folk rhythms and dynamic group movement.</p>
+          <p><strong>Thu | 5-6pm</strong></p>
+          <a class="button button-outline" href="folk-dance.html">Learn More</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="lead-section container" id="lead-form">
+      <div class="lead-copy">
+        <h3>Reserve Your Seat Today</h3>
+        <p>Send us your details and we will contact you with a personalized schedule and class guidance.</p>
+      </div>
+      <form class="lead-form" id="contactForm">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required />
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+        <label for="service">Select Program</label>
+        <select id="service" name="service" required>
+          <option value="Silambam">Silambam</option>
+          <option value="Classical Dance">Classical Dance</option>
+          <option value="Western Dance">Western Dance</option>
+          <option value="Folk Dance">Folk Dance</option>
+        </select>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Tell us what interests you..."></textarea>
+
+        <button class="button button-primary" type="submit">Submit Lead</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Kalaipuyal Academy. Traditional arts, modern guidance.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+{% extends 'academy/base.html' %}
+{% block title %}Home | Kalaipuyal Academy{% endblock %}
+
+{% block content %}
+<section class="hero container">
+  <div>
+    <span class="eyebrow">Kalaipuyal Academy</span>
+    <h2>Where Tradition and Art Unite</h2>
+    <p>Join our tailored classes in Silambam, Classical Dance, Western Dance, and Folk Dance. Discover a graceful learning experience rooted in culture and timeless craft.</p>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#lead-form">Enroll Now</a>
+      <a class="button button-secondary" href="{% url 'silambam' %}">View Silambam</a>
+    </div>
+  </div>
+  <div class="hero-image">
+    <img src="https://images.unsplash.com/photo-1516091870050-f8d6d8f3bb14?auto=format&fit=crop&w=800&q=80" alt="Traditional dance" />
+  </div>
+</section>
+
+<section class="services container" id="services">
+  <h3>Our Services</h3>
+  <p class="section-subtitle">Explore our four signature activities designed to strengthen body, mind and performance.</p>
+  <div class="service-grid">
+    {% for service in services %}
+    <article class="service-card">
+      <h4>{{ service.title }}</h4>
+      <p>{{ service.description }}</p>
+      <p><strong>{{ service.schedule }}</strong></p>
+      <a class="button button-outline" href="{% url service.url_name %}">Learn More</a>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="lead-section container" id="lead-form">
+  <div class="lead-copy">
+    <h3>Reserve Your Seat Today</h3>
+    <p>Send us your details and we will contact you with a personalized schedule and class guidance.</p>
+  </div>
+  <form class="lead-form" method="post" action="{% url 'lead_submit' %}">
+    {% csrf_token %}
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" placeholder="Your name" required />
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+    <label for="service">Select Program</label>
+    <select id="service" name="service" required>
+      {% for service in services %}
+      <option value="{{ service.title }}">{{ service.title }}</option>
+      {% endfor %}
+    </select>
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="4" placeholder="Tell us what interests you..."></textarea>
+
+    <button class="button button-primary" type="submit">Submit Lead</button>
+  </form>
+</section>
+{% endblock %}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Folk Dance | Kalaipuyal Academy</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Kalaipuyal Academy</h1>
+        <p>Folk Dance Program</p>
+      </div>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="silambam.html">Silambam</a>
+        <a href="classical-dance.html">Classical Dance</a>
+        <a href="western-dance.html">Western Dance</a>
+        <a href="folk-dance.html">Folk Dance</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="service-hero container">
+      <div>
+        <span class="eyebrow">Folk Dance</span>
+        <h2>Celebrate cultural rhythm with lively folk training</h2>
+        <p>Join our folk dance classes to learn traditional dances, community rhythms, and joyful movement.</p>
+        <p class="schedule"><strong>Schedule:</strong> Thu | 5-6pm</p>
+        <a class="button button-primary" href="#lead-form">Sign Up Now</a>
+      </div>
+      <div class="service-image">
+        <img src="https://images.unsplash.com/photo-1515150144380-bca1708c9b2f?auto=format&fit=crop&w=800&q=80" alt="Folk dance" />
+      </div>
+    </section>
+
+    <section class="content container">
+      <h3>Folk Dance Experience</h3>
+      <ul class="feature-list">
+        <li>Traditional folk rhythms and movement patterns</li>
+        <li>Group harmony, storytelling, and cultural celebration</li>
+        <li>Energetic choreography with community spirit</li>
+        <li>Fun, expressive training for all ages</li>
+      </ul>
+    </section>
+
+    <section class="lead-section container" id="lead-form">
+      <div class="lead-copy">
+        <h3>Lead Form</h3>
+        <p>Complete the form to receive folk dance class details and next steps.</p>
+      </div>
+      <form class="lead-form" id="contactForm">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required />
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+        <label for="service">Select Program</label>
+        <select id="service" name="service" required>
+          <option value="Silambam">Silambam</option>
+          <option value="Classical Dance">Classical Dance</option>
+          <option value="Western Dance">Western Dance</option>
+          <option value="Folk Dance">Folk Dance</option>
+        </select>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Share your interest..."></textarea>
+
+        <button class="button button-primary" type="submit">Submit Lead</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Kalaipuyal Academy.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

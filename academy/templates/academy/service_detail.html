@@ -1,0 +1,53 @@
+{% extends 'academy/base.html' %}
+{% block title %}{{ service.title }} | Kalaipuyal Academy{% endblock %}
+
+{% block content %}
+<section class="service-hero container">
+  <div>
+    <span class="eyebrow">{{ service.title }}</span>
+    <h2>{{ service.headline }}</h2>
+    <p>{{ service.description }}</p>
+    <p class="schedule"><strong>Schedule:</strong> {{ service.schedule }}</p>
+    <a class="button button-primary" href="#lead-form">{{ service.button_text }}</a>
+  </div>
+  <div class="service-image">
+    <img src="{{ service.image_url }}" alt="{{ service.title }}" />
+  </div>
+</section>
+
+<section class="content container">
+  <h3>{{ service.title }} Highlights</h3>
+  <ul class="feature-list">
+    {% for feature in service.features %}
+    <li>{{ feature }}</li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="lead-section container" id="lead-form">
+  <div class="lead-copy">
+    <h3>Lead Form</h3>
+    <p>Submit your details and our team will connect you to book {{ service.title }} classes.</p>
+  </div>
+  <form class="lead-form" method="post" action="{% url 'lead_submit' %}">
+    {% csrf_token %}
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" placeholder="Your name" required />
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+    <label for="service">Select Program</label>
+    <select id="service" name="service" required>
+      {% for item in services %}
+      <option value="{{ item.title }}" {% if item.slug == service.slug %}selected{% endif %}>{{ item.title }}</option>
+      {% endfor %}
+    </select>
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="4" placeholder="Questions or preferences..."></textarea>
+
+    <button class="button button-primary" type="submit">Submit Lead</button>
+  </form>
+</section>
+{% endblock %}

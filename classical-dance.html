@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Classical Dance | Kalaipuyal Academy</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Kalaipuyal Academy</h1>
+        <p>Classical Dance Program</p>
+      </div>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="silambam.html">Silambam</a>
+        <a href="classical-dance.html">Classical Dance</a>
+        <a href="western-dance.html">Western Dance</a>
+        <a href="folk-dance.html">Folk Dance</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="service-hero container">
+      <div>
+        <span class="eyebrow">Classical Dance</span>
+        <h2>Refine your grace with traditional dance training</h2>
+        <p>Learn classical techniques, expressive storytelling, and stage-ready poise through structured lessons.</p>
+        <p class="schedule"><strong>Schedule:</strong> Mon - Wed | 5:30-6:30pm</p>
+        <a class="button button-primary" href="#lead-form">Book Your Trial</a>
+      </div>
+      <div class="service-image">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="Classical dance" />
+      </div>
+    </section>
+
+    <section class="content container">
+      <h3>Classical Dance Focus</h3>
+      <ul class="feature-list">
+        <li>Footwork, rhythm, facial expression, and mudra technique</li>
+        <li>Storytelling through heritage choreography</li>
+        <li>Posture, flexibility, and emotional presence</li>
+        <li>Performance readiness and confidence building</li>
+      </ul>
+    </section>
+
+    <section class="lead-section container" id="lead-form">
+      <div class="lead-copy">
+        <h3>Lead Form</h3>
+        <p>Fill out the form to secure your classical dance class. We will follow up with details.</p>
+      </div>
+      <form class="lead-form" id="contactForm">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required />
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+        <label for="service">Select Program</label>
+        <select id="service" name="service" required>
+          <option value="Silambam">Silambam</option>
+          <option value="Classical Dance">Classical Dance</option>
+          <option value="Western Dance">Western Dance</option>
+          <option value="Folk Dance">Folk Dance</option>
+        </select>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Tell us your goals..."></textarea>
+
+        <button class="button button-primary" type="submit">Submit Lead</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Kalaipuyal Academy.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

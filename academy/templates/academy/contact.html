@@ -1,0 +1,43 @@
+{% extends 'academy/base.html' %}
+{% block title %}Contact | Kalaipuyal Academy{% endblock %}
+
+{% block content %}
+<section class="hero container">
+  <div>
+    <span class="eyebrow">Contact</span>
+    <h2>Get in touch with Kalaipuyal Academy</h2>
+    <p>Have questions about our services or want help choosing the right class? Send us your details and we will respond quickly.</p>
+    <p class="schedule"><strong>Office hours:</strong> Mon - Fri | 9am - 5pm</p>
+  </div>
+  <div class="service-image">
+    <img src="https://images.unsplash.com/photo-1496317556649-f930d733eea2?auto=format&fit=crop&w=800&q=80" alt="Contact Kalaipuyal Academy" />
+  </div>
+</section>
+
+<section class="lead-section container">
+  <div class="lead-copy">
+    <h3>Send us a message</h3>
+    <p>Complete the form and our team will help you register for the right program.</p>
+  </div>
+  <form class="lead-form" method="post" action="{% url 'lead_submit' %}">
+    {% csrf_token %}
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" placeholder="Your name" required />
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+    <label for="service">Interested Program</label>
+    <select id="service" name="service" required>
+      {% for service in services %}
+      <option value="{{ service.title }}">{{ service.title }}</option>
+      {% endfor %}
+    </select>
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="4" placeholder="Tell us what you would like to know..."></textarea>
+
+    <button class="button button-primary" type="submit">Submit Lead</button>
+  </form>
+</section>
+{% endblock %}
